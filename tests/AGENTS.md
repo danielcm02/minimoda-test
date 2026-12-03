@@ -1,22 +1,10 @@
+# AGENTS.md — tests/
 
+## Playwright
 
-\# AGENTS.md — tests/
-
-
-
-\## Playwright
-
-\- getByRole / getByLabel
-
-\- Prohibido waitForTimeout
-
-\- test('PAGO-01 …')
-
-\- Dudas → // A VERIFICAR
-
-\- No borrar ni test.skip/fixme
-
-\- Base: minimoda-navy.vercel.app
-
-
-
+- Usar `getByRole` / `getByLabel`.
+- Prohibido usar `waitForTimeout`.
+- Nombrar los tests con el formato `test('PAGO-01 …')`.
+- Las dudas se documentan como `// A VERIFICAR`.
+- No borrar tests ni usar `test.skip` / `test.fixme`.
+- Base: `minimoda-navy.vercel.app`.
