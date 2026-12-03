@@ -1,4 +1,4 @@
-﻿# Casos de prueba - Checkout MiniModa
+# Casos de prueba - Checkout MiniModa
 
 ## PAGO-01 - Compra válida
 
@@ -23,7 +23,7 @@
   7. Pulsar **Confirmar compra**.
 - **Verificación del carrito vacío antes de empezar:** Comprobar en el encabezado **Carrito, 0 productos**; al abrir `/carrito`, verificar **Carrito 0**, **Tu carrito está vacío.**, total **$ 0** y que **Finalizar compra** está deshabilitado. Se comprobó que, cuando hay exactamente una unidad de Body Manga Larga Estrellitas, pulsar una vez **Restar una unidad de Body Manga Larga Estrellitas** lleva a ese estado vacío.
 - **Resultado esperado:** Se muestra **Compra confirmada. Orden MM-...** con número de orden; la confirmación indica el país y el costo de envío.
-- **A VERIFICAR:** El rol accesible y locator del elemento que muestra la confirmación no se comprobaron activando una compra.
+- **Rol accesible utilizado en el test:** `status` (`page.getByRole('status')`). El test verifica la confirmación mediante ese rol.
 
 ## PAGO-0X - CVV inválido
 
@@ -45,4 +45,4 @@
 - **Verificación del carrito vacío antes de empezar:** Comprobar en el encabezado **Carrito, 0 productos**; al abrir `/carrito`, verificar **Carrito 0**, **Tu carrito está vacío.**, total **$ 0** y que **Finalizar compra** está deshabilitado. Se comprobó que, cuando hay exactamente una unidad de Body Manga Larga Estrellitas, pulsar una vez **Restar una unidad de Body Manga Larga Estrellitas** lleva a ese estado vacío.
 - **Resultado esperado:** Se muestra el mensaje **El CVV debe tener 3 o 4 dígitos.**
 - **Resultado observado:** Coincide con el esperado.
-- **A VERIFICAR:** El rol accesible y locator del elemento que muestra el mensaje de validación no se comprobaron activando el error en la interfaz.
+- **Rol accesible utilizado en el test:** `alert` (`page.getByRole('alert')`). El test verifica el mensaje de validación mediante ese rol.
