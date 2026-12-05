@@ -103,4 +103,9 @@ test('PAGO-0X – CVV inválido', async ({ page }) => {
   await expect(mensajeValidacion).toContainText(
     'El CVV debe tener 3 o 4 dígitos.',
   );
+  await expect(
+    page.getByRole('status').filter({
+      hasText: 'Compra confirmada. Orden',
+    }),
+  ).toHaveCount(0);
 });
