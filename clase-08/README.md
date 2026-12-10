@@ -35,7 +35,7 @@ Registro en Qase del defecto:
 
 Las capturas de las consultas SQL y del registro del defecto se encuentran en la carpeta [`evidencias/`](evidencias/).
 
-El informe de investigación está disponible en [`evidencias/informe-bug-stock-negativo.md`](evidencias/informe-bug-stock-negativo.md).
+El informe de investigación está disponible en [informe-bug-stock-negativo.md](informe-bug-stock-negativo.md).
 
 ## Herramientas utilizadas
 
