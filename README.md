@@ -43,8 +43,13 @@ Acá no está el código de la tienda, solo lo que producís vos como tester.
 - **Telegram:** el link de tu repo.
 
 
-## Reportes de QA
 
-- [Reporte de métricas de QA en Data Studio](reportes-qa/README.md)
+## Clase 09 – Testing de métricas QA
 
+Práctica de análisis de métricas de calidad para Checkout MiniModa.
+
+**Entregables:**
+
+- [Preguntas de negocio](clase-09/preguntas-negocio.md): definición de las preguntas que orientan el análisis.
+- [Reporte de métricas QA](reportes-qa/README.md): reporte interactivo, PDF, indicadores y datos utilizados.
 
