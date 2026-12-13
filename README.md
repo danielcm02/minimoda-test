@@ -41,3 +41,10 @@ Acá no está el código de la tienda, solo lo que producís vos como tester.
 - **GitHub:** `clase-01/practica.md` en tu fork.
 - **Qase:** proyecto MiniModa.
 - **Telegram:** el link de tu repo.
+
+
+## Reportes de QA
+
+- [Reporte de métricas de QA en Data Studio](reportes-qa/README.md)
+
+
